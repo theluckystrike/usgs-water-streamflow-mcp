@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/usgs-water-streamflow-mcp",
+  "title": "USGS Water Streamflow MCP",
+  "description": "Real-time USGS river gauge streamflow discharge, gauge height, and water temperature across the United States.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/usgs-water-streamflow-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/usgs-water-streamflow-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usgs-water-streamflow-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
